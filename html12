@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Practice HTML</title>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Arial; }
+        .box { border: 1px solid #000; padding: 10px; margin: 10px; }
+    </style>
+</head>
+
+<body>
+
+<h1>My Random HTML Page</h1>
+<p>This is a random HTML file created for practice.</p>
+
+<!-- RANDOM SECTIONS START -->
+<div class="box">
+    <h2>Section 1</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+</div>
+
+<div class="box">
+    <h2>Section 2</h2>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Cherry</li>
+        <li>Dragonfruit</li>
+    </ul>
+</div>
+
+<div class="box">
+    <h2>Section 3</h2>
+    <p>Random text paragraph 1.</p>
+    <p>Random text paragraph 2.</p>
+    <p>Random text paragraph 3.</p>
+</div>
+
+<!-- 50 RANDOM DIVS TO MAKE IT LONG -->
+<div class="box"><p>Random div 1 - Hello world!</p></div>
+<div class="box"><p>Random div 2 - This is practice.</p></div>
+<div class="box"><p>Random div 3 - Testing HTML.</p></div>
+<div class="box"><p>Random div 4 - GitHub repository test.</p></div>
+<div class="box"><p>Random div 5 - More random stuff.</p></div>
+<div class="box"><p>Random div 6 - Just typing anything.</p></div>
+<div class="box"><p>Random div 7 - HTML is fun.</p></div>
+<div class="box"><p>Random div 8 - CSS soon maybe.</p></div>
+<div class="box"><p>Random div 9 - Lorem ipsum.</p></div>
+<div class="box"><p>Random div 10 - Practice continues.</p></div>
+<div class="box"><p>Random div 11 - Random random.</p></div>
+<div class="box"><p>Random div 12 - Why am I typing this.</p></div>
+<div class="box"><p>Random div 13 - Keep going.</p></div>
+<div class="box"><p>Random div 14 - More lines.</p></div>
+<div class="box"><p>Random div 15 - Testing length.</p></div>
+<div class="box"><p>Random div 16 - Yes yes.</p></div>
+<div class="box"><p>Random div 17 - Almost halfway.</p></div>
+<div class="box"><p>Random div 18 - Still going.</p></div>
+<div class="box"><p>Random div 19 - HTML file getting long.</p></div>
+<div class="box"><p>Random div 20 - Continue typing.</p></div>
+
+<div class="box"><p>Random div 21</p></div>
+<div class="box"><p>Random div 22</p></div>
+<div class="box"><p>Random div 23</p></div>
+<div class="box"><p>Random div 24</p></div>
+<div class="box"><p>Random div 25</p></div>
+<div class="box"><p>Random div 26</p></div>
+<div class="box"><p>Random div 27</p></div>
+<div class="box"><p>Random div 28</p></div>
+<div class="box"><p>Random div 29</p></div>
+<div class="box"><p>Random div 30</p></div>
+<div class="box"><p>Random div 31</p></div>
+<div class="box"><p>Random div 32</p></div>
+<div class="box"><p>Random div 33</p></div>
+<div class="box"><p>Random div 34</p></div>
+<div class="box"><p>Random div 35</p></div>
+<div class="box"><p>Random div 36</p></div>
+<div class="box"><p>Random div 37</p></div>
+<div class="box"><p>Random div 38</p></div>
+<div class="box"><p>Random div 39</p></div>
+<div class="box"><p>Random div 40</p></div>
+
+<div class="box"><p>Random div 41</p></div>
+<div class="box"><p>Random div 42</p></div>
+<div class="box"><p>Random div 43</p></div>
+<div class="box"><p>Random div 44</p></div>
+<div class="box"><p>Random div 45</p></div>
+<div class="box"><p>Random div 46</p></div>
+<div class="box"><p>Random div 47</p></div>
+<div class="box"><p>Random div 48</p></div>
+<div class="box"><p>Random div 49</p></div>
+<div class="box"><p>Random div 50</p></div>
+
+<!-- RANDOM TABLE -->
+<table border="1" cellpadding="10" style="margin-top:20px;">
+    <tr>
+        <th>Number</th>
+        <th>Word</th>
+    </tr>
+    <tr><td>1</td><td>Alpha</td></tr>
+    <tr><td>2</td><td>Beta</td></tr>
+    <tr><td>3</td><td>Gamma</td></tr>
+    <tr><td>4</td><td>Delta</td></tr>
+    <tr><td>5</td><td>Epsilon</td></tr>
+</table>
+
+<!-- RANDOM LONG PARAGRAPH -->
+<p>
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum egestas justo non 
+    tortor bibendum, sit amet gravida sem volutpat. Integer eu dolor vel dolor volutpat 
+    accumsan. Nullam pretium, justo vitae egestas tempor, nibh odio aliquam magna, 
+    pellentesque aliquet ligula urna in dolor.
+</p>
+
+</body>
+</html>
